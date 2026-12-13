@@ -336,7 +336,7 @@ En caso de colisión, además, aparece un texto indicando que la partida ha acab
 ## Datasets usados
 
 - [WIDER FACE for YOLO (Para detector de caras)](https://www.kaggle.com/datasets/lylmsc/wider-face-for-yolo-training)
-- [Hámster, (recogido a mano)](https://drive.google.com/file/d/145PJbvVxZh81FnwlnNA7bkNlE9ihglpk/view?usp=sharing)
+- [Hámster, (recogido a mano)](https://drive.google.com/drive/folders/1wIC1LseKr-kBrbb-kwPuICbS3fdMZd3i?usp=sharing)
 - [FER-2013 (Para clasificador de emociones)](https://www.kaggle.com/code/shivambhardwaj0101/emotion-detection-fer-2013/notebook)
 
 ## Referencias
