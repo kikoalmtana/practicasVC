@@ -25,7 +25,7 @@ El objetivo final de la práctica es crear un pipeline en el que entra un video 
 
 De esta forma se obtiene finalmente un prototipo capaz de procesar un video y extraer la información solicitada para la entrega de la práctica.
 
-Se adjunta link de [Google Drive](https://drive.google.com/drive/folders/1Z01LCtcMmDV7K0XNn0mcDfsvk4-wujTI?usp=sharing) con el dataset original sin modificar
+Se adjunta link de [Google Drive](https://drive.google.com/drive/folders/1yetwLVCCmhIO9wP2_5XtKrgsFA0H3z71?usp=sharing) con el dataset original sin modificar
 
 ## Planteamiento de las actividades de la práctica
 
@@ -281,7 +281,7 @@ Todo lo que se detecte en el video se escribe en un fichero csv que se exporta c
 
 Cabe destacar que en este punto además el video se procesa fotograma a fotograma, de forma que la finalizar la ejecución del prototipo, no solo devuelve un csv con todas las detecciones, también devuelve un video donde se puede observar toda la ejecución del modelo y sus detecciones con mayor fluidez que en tiempo real.
 
-Se adjunta link de [Google Drive](https://drive.google.com/file/d/1FQ-PZ9ktng1plKiiStxzqCiDsWfreKxG/view?usp=sharing) con el vídeo final (Detector de matrículas + OCR + censura)
+Se adjunta link de [Google Drive](https://drive.google.com/file/d/1x_k7XI_7bdEpSY2DRloYZlcB-E_C4hWZ/view?usp=sharing) con el vídeo final (Detector de matrículas + OCR + censura)
 
 ## 9. Apartados adicionales/optativos
 
